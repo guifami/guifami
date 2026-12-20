@@ -1,27 +1,24 @@
 <h1 align="center">Olá! Eu sou o Guilherme 👋</h1>
 
 <p align="center">
-  Engenheiro de Software apaixonado por <strong>Desenvolvimento, Cloud e Segurança da Informação</strong>.  
+  <strong>Tech Lead e Engenheiro de Software</strong> no Pix do next, o banco digital do Bradesco.
   <br>
-  Sempre em busca de transformar tecnologia em soluções escaláveis e eficientes.
+  Java, Kafka, AWS e IA aplicada em produção.
 </p>
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante de Ciência da Computação com sólida experiência em desenvolvimento de software e um grande interesse por soluções modernas e seguras na nuvem. Atuo com foco em qualidade de código, escalabilidade e boas práticas arquiteturais, com especial atenção a ambientes distribuídos e de missão crítica.
+Trabalho com desenvolvimento full stack há mais de cinco anos, com foco em Java, microsserviços e sistemas distribuídos. Hoje lidero um squad de nove pessoas no Pix do next e continuo programando o Core em Java, da conversa com o negócio até a operação em produção.
 
-Tenho experiência prática em:
+- 💸 **Pix:** com o time, entreguei o Pix Automático, a majoração de limites e o MED 2.0, que ajuda a recuperar valores em casos de fraude.
+- 🤖 **IA em produção:** criei um fluxo que rastreia incidentes entre os microsserviços, encontra a causa no código e sugere a correção, com cerca de 93% de assertividade.
+- 🏦 **Itaú, de 2021 a 2025:** entrei como jovem aprendiz e saí como analista de engenharia pleno. Levei IA para o desenvolvimento, com entregas de 15% a 35% mais rápidas, e conduzi workshops para mais de 100 pessoas.
+- 🎓 **Formação:** Ciência da Computação na USCS, Liderança e Inovação no MIT Professional Education e, agora, pós em Transformação Digital no Insper.
+- 📜 **Certificações AWS:** Solutions Architect Associate e Cloud Practitioner.
 
-- 💻 **Desenvolvimento de aplicações web com Angular, Java, Spring Boot e .NET Core**
-- 🧩 **Arquitetura Hexagonal e Clean Architecture**
-- 🔐 **Segurança da informação com práticas modernas de autenticação e criptografia (JWT, KMS, Secrets Manager)**
-- ☁️ **Desenvolvimento e infraestrutura na AWS (Lambda, ECS, EKS, RDS, S3 etc.)**
-- 📦 **Contêineres e orquestração com Docker e Kubernetes**
-- 🧪 **Testes automatizados (unitários/integrados) com cobertura via JaCoCo e Coverlet**
-- 📈 **Observabilidade com Datadog, Splunk, Grafana, AppDynamics e CloudWatch**
-- ⚙️ **Infraestrutura como código com Terraform e CloudFormation**
+Tenho experiência prática com arquitetura hexagonal, testes automatizados, Kubernetes, Terraform e observabilidade com Datadog.
 
 ---
 
@@ -54,6 +51,16 @@ Uma IA de verdade roda em uma placa 3D, dentro do navegador. Arranque uma memór
 `Angular` `Three.js` `TypeScript` `PyTorch` `Transformer` `Docker`
 
 **[Abrir o site](https://guifami.github.io/take-apart-ai-web/)** · [Código](https://github.com/guifami/take-apart-ai-web)
+
+### 🎄 Natal Exagerado
+
+<a href="https://guifami.github.io/snow-globe-web/"><img src="https://raw.githubusercontent.com/guifami/snow-globe-web/main/docs/screen.jpg" alt="Globo de neve com uma vila iluminada, sobre uma mesa de Natal, com um nome gravado na placa e escrito na neve" /></a>
+
+Um globo de neve com uma vila inteira dentro. A pessoa grava um nome, escolhe o tamanho do exagero e manda por link. Quem recebe limpa o vidro congelado com o dedo e vê tudo acender.
+
+`Angular` `Three.js` `GLSL` `WebGPU` `Path tracing` `Web Audio`
+
+**[Abrir o site](https://guifami.github.io/snow-globe-web/)** · [Código](https://github.com/guifami/snow-globe-web)
 
 ### 🌐 No ar, é só abrir
 
