@@ -45,6 +45,16 @@ Um sistema Java de verdade que qualquer pessoa pode derrubar. Agentes de IA inve
 
 **[Abrir o site](https://guifami.github.io/break-my-prod-web/)** · [Backend e agentes](https://github.com/guifami/break-my-prod-api) · [Front](https://github.com/guifami/break-my-prod-web)
 
+### 🤖 Desmonte uma IA
+
+<a href="https://guifami.github.io/take-apart-ai-web/"><img src="https://raw.githubusercontent.com/guifami/take-apart-ai-web/main/docs/screen.jpg" alt="Placa de vídeo em 3D sem a carcaça e sem duas memórias, com o robô Pino assustado e a IA repetindo a mesma palavra" /></a>
+
+Uma IA de verdade roda em uma placa 3D, dentro do navegador. Arranque uma memória e ela começa a travar nas palavras; arranque o dissipador e a placa desliga. O robô Pino explica cada peça e responde perguntas.
+
+`Angular` `Three.js` `TypeScript` `PyTorch` `Transformer` `Docker`
+
+**[Abrir o site](https://guifami.github.io/take-apart-ai-web/)** · [Código](https://github.com/guifami/take-apart-ai-web)
+
 ### 🌐 No ar, é só abrir
 
 <table>
