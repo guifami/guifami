@@ -72,6 +72,16 @@ O banco dos bruxos que só abre à noite. A pessoa desenha uma runa no ar para a
 
 **[Abrir o site](https://guifami.github.io/moonlit-bank-web/)** · [Código](https://github.com/guifami/moonlit-bank-web)
 
+### 📖 Bíblia Aberta
+
+<a href="https://guifami.github.io/open-bible-web/"><img src="https://raw.githubusercontent.com/guifami/open-bible-web/main/docs/screen.jpg" alt="Bíblia de couro aberta num cantinho de oração, com vela acesa, xícara de café, caderno e margaridas, e um pequeno Jesus de barro sentado na beirada das páginas, no computador e no celular" /></a>
+
+Uma Bíblia aberta num cantinho de oração, com seis versões livres inteiras: Bíblia Livre, Open Nova Bíblia Viva, King James, World English Bible, Reina-Valera e Vulgata. As páginas viram no dedo, o texto é diagramado e impresso ao vivo sobre a foto, e um pequeno Jesus de barro caminha até o versículo tocado, cita os Evangelhos e acende uma lamparina para ler à luz da vela.
+
+`Angular` `Three.js` `GLSL` `WebGPU` `Path tracing` `Web Speech` `Web Workers`
+
+**[Abrir o site](https://guifami.github.io/open-bible-web/)** · [Código](https://github.com/guifami/open-bible-web)
+
 ### 🌐 No ar, é só abrir
 
 <table>
