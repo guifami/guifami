@@ -62,6 +62,16 @@ Um globo de neve com uma vila inteira dentro. A pessoa grava um nome, escolhe o 
 
 **[Abrir o site](https://guifami.github.io/snow-globe-web/)** · [Código](https://github.com/guifami/snow-globe-web)
 
+### 🌙 Banco Plenilúnio
+
+<a href="https://guifami.github.io/moonlit-bank-web/"><img src="https://raw.githubusercontent.com/guifami/moonlit-bank-web/main/docs/screen.jpg" alt="Salão de pedra de um banco de bruxos, com a porta redonda do cofre em aço azul e latão entre candelabros, e o cofre cheio de moedas no celular" /></a>
+
+O banco dos bruxos que só abre à noite. A pessoa desenha uma runa no ar para abrir o cofre, ilumina o ouro com a varinha e manda dinheiro por mariposas de papel. Antes de cada envio, um antifraude lê a transferência e pode deixar passar, pedir a runa ou segurar.
+
+`Angular` `Three.js` `GLSL` `WebGPU` `Path tracing` `Web Audio`
+
+**[Abrir o site](https://guifami.github.io/moonlit-bank-web/)** · [Código](https://github.com/guifami/moonlit-bank-web)
+
 ### 🌐 No ar, é só abrir
 
 <table>
