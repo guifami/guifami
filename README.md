@@ -32,6 +32,16 @@ Tenho experiência prática com arquitetura hexagonal, testes automatizados, Kub
 
 ## 💼 Projetos em Destaque
 
+### 🎮 Plugado, meu portfólio jogável
+
+<a href="https://guifami.github.io/"><img src="https://raw.githubusercontent.com/guifami/guifami.github.io/main/public/share/game-pt.jpg" alt="Uma avenida molhada à noite, em azul e verde-água, com o nome Guilherme Ruiz em um letreiro aceso que se reflete no chão" /></a>
+
+A minha história em um mundo 3D que se percorre rolando a página ou com as setas. Começa em um quarto de criança, passa pelos violões que meu irmão gêmeo e eu pedimos ao Papai Noel, pelos palcos e pela TV, e chega à tecnologia e ao Pix. Roda no navegador, no celular e no computador, em português, inglês e espanhol. Cada cena foi esculpida por código.
+
+`Angular` `Three.js` `TypeScript` `WebGPU` `Web Audio` `Playwright`
+
+**[Jogar](https://guifami.github.io/)** · [Ler sem jogar](https://guifami.github.io/perfil/) · [Código](https://github.com/guifami/guifami.github.io)
+
 ### 🔥 Quebre minha produção
 
 <a href="https://guifami.github.io/break-my-prod-web/"><img src="https://raw.githubusercontent.com/guifami/break-my-prod-api/main/docs/tela.jpg" alt="Agentes de IA investigam um deadlock e pedem aprovação para corrigir" /></a>
